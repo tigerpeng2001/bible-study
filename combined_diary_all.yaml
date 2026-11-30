@@ -10959,3 +10959,58 @@
       nuance_in_context: questions an underlying reason, fact, or situation ('is it
         that...?')
   Friday_review: null
+- date: '2026-11-30'
+  weekday: Monday
+  book: Juan
+  version: Nueva Biblia de las Américas (NBLA)
+  target_language: Spanish
+  verses:
+    '7:35':
+    - 'Decían entonces los judíos entre sí: «¿Adónde piensa irse Este que no lo podamos
+      encontrar? ¿Será acaso que quiere irse a la dispersión entre los griegos y enseñar
+      a los griegos?"'
+    '7:36':
+    - ¿Qué quiere decir esto que ha dicho: “Me buscarán y no me hallarán; y donde
+        Yo esté, ustedes no podrán ir”?»
+    '7:37':
+    - En el último día, el gran día de la fiesta, Jesús puesto en pie, exclamó en alta voz: «Si
+        alguien tiene sed, que venga a Mi y beba.
+    '7:38':
+    - El que cree en Mí, como ha dicho la Escritura: ”De lo más profundo de su ser
+        brotarán ríos de agua viva”».
+    '7:39':
+    - Pero Él decía esto del Espíritu, que los que habían creído en Él habían de recibir;
+      porque el Espíritu no había sido dado todavía, pues Jesús aún no había sido
+      glorificado.
+  vocabulary:
+    decían: v. decir. decían. they said. imperfect tense for ellos/ustedes
+    entre sí: adv. entre sí. among themselves
+    piensa: v. pensar. piensa. he/she thinks. present tense for él/ella
+    acaso: adv. acaso. perhaps / by any chance
+    dispersión: n. dispersión. dispersión. dispersion / scattering
+    griegos: n. griegos. griegos. Greeks
+    hallarán: v. hallar. hallarán. they will find. future tense for ellos/ustedes
+    puesto: v. poner. puesto. put / placed. past participle
+    escritura: n. escritura. escritura. Scripture / writing
+    profundo: adj. profundo. profundo. deep / profound
+    brotarán: v. brotar. brotarán. they will spring / they will gush. future tense
+      for ellos/ustedes
+    ríos: n. ríos. ríos. rivers
+    habían creído: v. creer. creído. had believed. past perfect tense for ellos/ustedes
+    había de recibir: v. recibir. recibir. was to receive. past tense for él/ella
+    había sido dado: v. dar. dado. had been given. past perfect tense for él/ella
+  grammar:
+  - construction: haber de + infinitive
+    example: había de recibir
+    register: formal, literary, or biblical
+    nuance: destiny, expectation, or future event seen from a past viewpoint
+  - construction: tener que + infinitive
+    example: tenía que recibir
+    register: everyday spoken Spanish
+    nuance: practical obligation or necessity (had to)
+  - construction: ir a + infinitive
+    example: iba a recibir
+    register: everyday spoken Spanish
+    nuance: near-future intention or expectation from a past viewpoint (was going
+      to)
+  Friday_review: null
