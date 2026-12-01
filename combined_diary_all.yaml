@@ -11014,3 +11014,47 @@
     nuance: near-future intention or expectation from a past viewpoint (was going
       to)
   Friday_review: null
+- date: '2026-12-01'
+  weekday: Tuesday
+  book: Juan
+  version: Nueva Biblia de las Américas (NBLA)
+  target_language: Spanish
+  verses:
+    '7:40':
+    - Entonces algunos de la multitud, cuando oyeron estas palabras, decían: «Verdaderamente
+        Este es el Profeta».
+    '7:41':
+    - 'Otros decían: «Este es el Cristo». Pero otros decían: «¿Acaso el Cristo ha
+      de venir de Galilea?'
+    '7:42':
+    - ¿No ha dicho la Escritura que el Cristo viene de la descendencia de David, y
+      de Belén, la aldea de donde era David?».
+    '7:43':
+    - Así que surgió una división entre la multitud por causa de Él.
+    '7:44':
+    - Y algunos de ellos querían prender a Jesús, pero nadie le echó mano
+  vocabulary:
+    así que: conj. así que. así que. so / therefore
+    surgió: v. surgir. surgió. it arose / it emerged. preterite tense tense of surgir
+      for él/ella/usted.
+    prender: v. prender. prender. to seize / to capture
+    echó: v. echar. echó. he/she/it threw / cast. preterite tense of echar for él/ella/usted.
+  grammar:
+    phrase: ¿Acaso el Cristo ha de venir de Galilea?
+    tone: Rhetorical / skeptical question implying disbelief
+    breakdown:
+    - token: ¿Acaso
+      role: Interrogative particle
+      note: Introduces a skeptical or rhetorical question ('Surely / Could it be that...')
+    - token: el Cristo
+      role: Definite article + noun (subject)
+      note: Masculine singular; 'the Christ / Messiah'
+    - token: ha de venir
+      role: Periphrastic construction (haber + de + infinitive)
+      note: 3rd-person singular present 'ha' + 'de' + 'venir' ('to come'); expresses
+        destiny, expectation, or formal/prophetic futurity ('is to come / is supposed
+        to come')
+    - token: de Galilea?
+      role: Preposition + proper noun (origin)
+      note: Indicates geographical origin or provenance ('from Galilee?')
+  Friday_review: null
