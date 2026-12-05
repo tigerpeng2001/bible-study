@@ -5608,3 +5608,51 @@
         role: rhetorical_question
         meaning: rhetorical negative question ("isn't it / doesn't it?")
   Friday_review: null
+- date: '2026-12-03'
+  weekday: Thursday
+  book: ヨハネによる福音書
+  version: 新共同訳 (日本聖書協会 1987, 1988)
+  target_language: Japanese
+  verses:
+    '8:1': 'イエスはオリーブ山へ行かれた。
+
+      '
+    '8:2': '朝早く、再び神殿の境内の入られると、民衆は皆、ご自分のところにやって来だので、座って教え始められた。
+
+      '
+    '8:3': 'そこへ、律法学者たちやファリサイ派の人々が、姦通の現場で捕らえられた女を連れて来て、真ん中に立たせ、
+
+      '
+    '8:4': 'イエスに言った。「先生、この女は姦通をしているときに捕まりました。
+
+      '
+    '8:5': 'こういう女は石で打つ殺せと、モーセは律法の中で命じています。ところで、あなたはどうお考えになりますか。」
+
+      '
+    '8:6': 'イエスを試して、訴える口実を得るために、こう言ったのである。いえすはかがみ込み、指で地面に何か書き始められた。
+
+      '
+  vocabulary:
+    再び: adv. ふたたび. 再び. again / once more.
+    境内: 'n. けいだい. 境内. temple precincts / grounds of a shrine. '
+    やって来た: v. やってきた. やって来る. to come / to arrive. past tense やって来た
+    そこへ: adv. そこへ. そこへ. to there / to that place.
+    姦通: n. かんつう. 姦通. adultery.
+    捕まりました: v. つかまりました. 捕まる. to be caught / to be captured. past tense 捕まりました
+    こういう: adj. こういう. こういう. such / like this.
+    石: n. いし. 石. stone.
+    撃ち殺せ: v. うちころせ. 撃ち殺す. to stone to death / to kill by stoning. imperative form
+      撃ち殺せ
+    命じています: v. めいじています. 命じる. to command / to order. continuative stem 命じ
+    ところで: conj. ところで. ところで. by the way / incidentally / now then.
+    お考えになりますか: exp. おかんがえになりますか. お考えになる. to think / to consider. honorific form お考えになりますか
+    試して: v. ためして. 試す. to try / to test. continuative stem 試し
+    訴える: v. うったえる. 訴える. to sue / to bring a case against / to appeal. continuative
+      stem 訴え
+    口実: n. こうじつ. 口実. pretext / excuse.
+    得る: v. える. 得る. to obtain / to get. continuative stem 得
+    かがみ込み: v. かがみこむ. かがみ込む. to stoop / to bend down. continuative stem かがみ込み
+    指: n. ゆび. 指. finger.
+    地面: n. じめん. 地面. ground / earth.
+  grammar: null
+  Friday_review: null
