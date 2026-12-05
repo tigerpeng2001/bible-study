@@ -1,0 +1,69 @@
+date: "2026-12-02"
+weekday: "Wednesday"
+book: "ヨハネによる福音書"
+version: "新共同訳 (日本聖書協会 1987, 1988)"
+target_language: "Japanese"
+verses:
+  "7:45":
+    - さて、祭司長たちやファリサイ派の人々は、下役たちに戻って来たとき、「どうして、あの男を連れて来なかったのか」と言った。
+  "7:46":
+    - 下役たちは、「今まで、あの人のように話した人はいません」と答えた。
+  "7:47":
+    - すると、ファリサイ派の人々は言った。「お前たりまでも惑わされたのか。
+  "7:48":
+    - 議員やファリサイ派の人々の中に、あの男を信じた者がいるだろうか。
+  "7:49":
+    - だが、立法を知らないこの群衆は、呪われている。」
+  "7:50":
+    - 彼らの中の一人で、以前イエスを訪ねたことのあるニコデモが言った。
+  "7:51":
+    - 「我々の律法によれば、まず本人から事情を聞き、何をしたかを確かめだうえでかけれな、判決を下してはならないことになっているではないか。」
+  "7:52":
+    - 彼らは答えて言った。「あなたもガリラヤ出身なのか。よく調べてみなさい。ガリラヤからは預言者の出ないことがわかる。」
+vocabulary:
+  さて: "adv. さて. さて. well then / now / so."
+  戻って来た: "v. 戻る. もどってきた. to return / to come back. past tense of 戻る."
+  連れて来なかった: "v. 連れて来る. つれてこなかった. did not bring. past negative form of 連れて来る."
+  ように: "adv. ように. ように. so / to that extent / like that / in that way."
+  すると: "conj. すると. すると. then / thereupon / accordingly."
+  お前たり: "n. お前たり. おまえたり. you (plural)."
+  まで: "adv. まで. まで. until / up to / as far as."
+  惑わされた: "v. 惑わす. まどわされた. to be misled / to be deceived. past passive form of 惑わす."
+  だろう: "aux. だろう. だろう. probably / I suppose / I guess."
+  だが: "conj. だが. だが. but / however."
+  呪われている: "v. のろう. 呪う. のろわれている. 呪われている to be cursed. passive form of のろう. いる form indicates ongoing state."
+  以前: "adv. 以前. いぜん. before / previously."
+  訪ねた: "v. 訪ねる. たずねた. visited / called on. past tense of 訪ねる."
+  よれば: "adv. よれば. よれば. according to / based on."
+  まず: "adv. まず. まず. first / firstly / to begin with."
+  本人: "n. 本人. ほんにん. the person himself / herself."
+  事情: "n. 事情. じじょう. circumstances / situation."
+  確かめ: "v. 確かめる. たしかめ. to confirm / to ascertain. continuative/masu-stem form of 確かめる."
+  うえで: "adv. うえで. うえで. after / upon / in the context of. indicates that the action is done after considering the preceding action or condition."
+  なければ: "aux. ない. なければ. if not / unless. conditional form of ない."
+  判決: "n. 判決. はんけつ. judgment / verdict."
+  下して: "v. 下す. くだして. to give / to hand down (a judgment). continuative/masu-stem form of 下す."
+  調べてみなさい: "v. 調べる. しらべてみなさい. please check / try to investigate. imperative form of 調べてみる."
+  わかる: "v. わかる. わかる. to understand / to know."
+grammar:
+  判決を下してはならないことになっているではないか。:
+    translations:
+      literal: "Has it not been established that one must not hand down a judgment?"
+      natural: "Our law doesn't judge a man [before hearing him], does it?"
+    breakdown:
+      - 判決を[はんけつを]:
+        role: object
+        meaning: judgment/verdict + object marker
+      - 下しては[くだしては]:
+        role: verb_te_wa
+        meaning: hand down/issue (下す te-form) + topic/contrast particle は
+      - ならない[ならない]:
+        role: auxiliary_negative
+        meaning: negative of なる; 〜てはならない = must not / is forbidden to
+      - ことになっている[ことになっている]:
+        role: stative_rule
+        meaning: nominalizer こと + stative になっている = established rule/custom that
+      - ではないか[ではないか]:
+        role: rhetorical_question
+        meaning: rhetorical negative question ("isn't it / doesn't it?")
+Friday_review:
