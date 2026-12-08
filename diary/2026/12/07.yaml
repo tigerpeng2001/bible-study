@@ -1,0 +1,55 @@
+date: "2026-12-07"
+weekday: "Monday"
+book: "Juan"
+version: "Nueva Biblia de las Américas (NBLA)"
+target_language: "Spanish"
+verses:
+  "8:7":
+    - Pero como insistían en preguntar, Jesús se enderezó y les dijo: «El que de ustedes esté sin pecado, sea el primero en tirarle una piedra».
+  "8:8":
+    - E inclinándose de nuevo, escribía en la tierra.
+  "8:9":
+    - Al oír ellos esto, se fueron retirando uno a uno comenzando por los de mayor edad, y dejaron solo a Jesús y a la mujer que estaba en medio.
+  "8:10":
+    - Enderezándose Jesús, le dijo: «Mujer, ¿dónde están ellos? ¿Ninguno te ha condenado?» 
+  "8:11":
+    - «Ninguno, Señor», respondió ella. Entonces Jesús le dijo: «Yo tampoco te condeno. Vete; y desde ahora no peques más».
+vocabulary:
+  pero como: "conj. pero como. but as / since"
+  insistían: "v. insistir. insistían. they insisted. imperfect tense for ellos/ustedes"
+  enderezó: "v. enderezar. enderezó. he/she straightened up. past tense for él/ella"
+  tirarle: "v. tirar. tirarle. to throw at him/her. infinitive with indirect object"
+  e: "conj. e. and (used before words starting with 'i' or 'hi')"
+  inclinándose: "v. inclinarse. inclinándose. bending down. gerund for él/ella"
+  de nuevo: "adv. de nuevo. de nuevo. again"
+  retirando: "v. retirar. retirando. withdrawing / leaving. gerund for él/ella"
+  edad: "n. edad. edad. age"
+  condeno: "v. condenar. condeno. I condemn. present tense for yo"
+  desde: "prep. desde. desde. from / since"
+grammar:
+   "Al oír ellos esto":
+      - translation: "Upon their hearing this"
+        grammar_and_nuance_notes:
+          al_plus_infinitive_vs_cuando:
+            structure: "al + infinitive (al oír)"
+            meaning: "upon hearing / as soon as [someone] heard"
+            nuance: >
+              Creates a crisp, narrative sense of immediate reaction or direct sequence
+              (similar to English "When they heard this..." in the CSB parallel text),
+              whereas "cuando" + finite verb states a general or broader time frame.
+          neuter_demonstrative_esto:
+            form: "esto"
+            grammatical_gender: "neuter"
+            accent_mark: false
+            nuance: >
+              Points to an abstract idea, statement, or situation rather than a specific
+              masculine or feminine noun—here referring to Jesus's challenge in Juan 8:7
+              about being without sin before throwing the first stone.
+          subject_pronoun_ellos:
+            form: "ellos"
+            position: "between infinitive (oír) and object (esto)"
+            nuance: >
+              Spanish often drops explicit subject pronouns when the subject is clear, so
+              inserting "ellos" adds slight emphasis on "they"—spotlighted here as the
+              accusers/questioners reacting to Jesus's words before departing.
+Friday_review:
