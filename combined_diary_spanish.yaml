@@ -5587,3 +5587,53 @@
 
             '
   Friday_review: null
+- date: '2026-12-08'
+  weekday: Tuesday
+  book: Juan
+  version: Nueva Biblia de las Américas (NBLA)
+  target_language: Spanish
+  verses:
+    '8:12':
+    - Jesús les habló otra vez, diciendo: «Yo soy la luz del mundo; el que me sigue
+        no andará en tinieblas, sino que tendrá la Luz de la vida».
+    '8:13':
+    - Entonces los fariseos le dijeron: «Tú das testimonio de Ti mismo; Tu testimonio
+        no es verdadero».
+    '8:14':
+    - Jesús les respondió: «Aunque Yo doy testimonio de Mí mismo, Mi testimonio es
+        verdadero, porque Yo sé de dónde he venido y adónde voy;
+    - pero ustedes no saben de dónde vengo ni adónde voy.
+    '8:15':
+    - Ustedes juzgan según la carne; Yo no juzgo a nadie.
+    '8:16':
+    - Pero si Yo juzgo, Mi juicio es verdadero; porque no soy Yo solo, sino Yo y el
+      Padre que me envió.
+    '8:17':
+    - Aun en la ley de ustedes está escrito que el testimonio de dos hombres es verdadero.
+    '8:18':
+    - Yo soy el que da testimonio de Mí mismo, y también da testimonio de Mí el que
+      me envió.»
+    '8:19':
+    - Entonces le decían: «¿Dónde está Tu Padre?». «Ustedes no me conocen a Mí ni
+        a Mi Padre», les respondió Jesús. «Si me conocieran, conocerían también a
+        Mi Padre.»
+    '8:20':
+    - Estas palabras las pronunció en el lugar del tesoro, cuando enseñaba en el templo;
+      y nadie lo prendió, porque todavía no había llegado Su hora.
+  vocabulary:
+    andará: v. andar. andará. he/she/it will walk / go. future tense of andar for
+      él/ella/usted.
+    tinieblas: n. tiniebla. tinieblas. darkness / gloom. plural form of tiniebla.
+    tendrá: v. tener. tendrá. he/she/it will have. future tense of tener for él/ella/usted.
+    aunque: conj. aunque. aunque. although / even though
+    juzgan: v. juzgar. juzgan. they judge. present tense of juzgar for ellos/ellas/ustedes.
+    según: prep. según. según. according to / in accordance with
+    juzgo: v. juzgar. juzgo. I judge. present tense of juzgar for yo.
+    juicio: n. juicio. juicio. judgment / verdict.
+    aun: adv. aun. aun. even / still / yet
+    conocieran: v. conocer. conocieran. they knew / they would know. imperfect subjunctive
+      of conocer for ellos/ellas/ustedes.
+    conocerían: v. conocer. conocerían. they would know. conditional tense of conocer
+      for ellos/ellas/ustedes.
+  grammar: null
+  Friday_review: null
