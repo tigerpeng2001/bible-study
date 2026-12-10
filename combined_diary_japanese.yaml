@@ -5656,3 +5656,47 @@
     地面: n. じめん. 地面. ground / earth.
   grammar: null
   Friday_review: null
+- date: '2026-12-09'
+  weekday: Wednesday
+  book: ヨハネによる福音書
+  version: 新共同訳 (日本聖書協会 1987, 1988)
+  target_language: Japanese
+  verses:
+    '8:21':
+    - そこで、イエスはまた言われた。「わたしは去っていく。あなたたちはわたしを探しだろう。だが、あなたたちは自分の罪のうちに死ぬことになる。
+    - わたしの行く所に、あなたたちは来ることができない。」
+    '8:22':
+    - ユダヤ人たちが、「『わたしの行く所に、あなたたちは来ることができない』と言っているが、自殺でもするつもりなのだろうか」と話していると、
+    '8:23':
+    - イエスは彼らに言われた。「あなたたちは下のものに属しているが、わたしは上のものに属している。あなたたちはこの世に属しているが、わたしはこの世に属していない。
+    '8:24':
+    - だから、あなたたちは自分の罪のうちに死ぬことになると、わたしは言ったのである。『わたしはある』ということを信じないならば、あなたたちは自分の罪のうちに死ぬことになる。」
+    '8:25':
+    - 彼らが、「あなたは、いったい、どなたですか」と言うと、イエスは言われた。「それは初めから話しているではないか。
+    '8:26':
+    - あなたたちについては、言うべきこと、裁くべきことがだくさんある。しかし、わたしをお遣わしになった方は真実であり、わたしはその方から聞いたことを、世に向かって話している。」
+  vocabulary:
+    去っていく: v. 去る. さっていく. to leave / to go away. continuative form of 去る.
+    捜す: v. 捜す. さがす. to search / to look for.
+    だが: conj. だが. だが. but / however.
+    自殺: n. 自殺. じさつ. suicide.
+    つもり: n. つもり. つもり. intention / plan / expectation.
+    なの: aux. なの. なの. explanatory/confirmatory particle used to seek or provide explanation.
+    だろう: aux. だろう. だろう. probably / I suppose / I guess.
+    下: n. 下. した. lower part / below / under.
+    上: n. 上. うえ. upper part / above / over.
+    属している: v. 属する. ぞくしている. to belong to / to be affiliated with. continuative form
+      of 属する.
+    ことになる: exp. ことになる. ことになる. to end up / to result in / to come about. indicates
+      that a certain situation or outcome will occur as a result of circumstances.
+    ならば: conj. ならば. ならば. if / in case / provided that.
+    いったい: adv. いったい. 一体. what on earth / really / actually.
+    べき: aux. べき. べき. should / ought to / must. indicates a moral or logical obligation.
+    裁く: v. 裁く. さばく. to judge / to try (a case).
+    お遣わしになった: v. お遣わしになる. おつかわしになった. to send (honorific). past tense.
+    真実: n. 真実. しんじつ. truth / reality.
+  grammar:
+    〜てはならない: exp. 〜てはならない. 〜てはならない. must not / is forbidden to. indicates prohibition.
+    ことになる: exp. ことになる. ことになる. to end up / to result in / to come about. indicates
+      that a certain situation or outcome will occur as a result of circumstances.
+  Friday_review: null
