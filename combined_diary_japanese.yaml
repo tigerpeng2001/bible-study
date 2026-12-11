@@ -5700,3 +5700,39 @@
     ことになる: exp. ことになる. ことになる. to end up / to result in / to come about. indicates
       that a certain situation or outcome will occur as a result of circumstances.
   Friday_review: null
+- date: '2026-12-10'
+  weekday: Thursday
+  book: ヨハネによる福音書
+  version: 新共同訳 (日本聖書協会 1987, 1988)
+  target_language: Japanese
+  verses:
+    '8:27':
+    - 彼らは、イエスが御父について話しておられることを悟らなかった。
+    '8:28':
+    - そこで、イエスは言われた。「あなたたちは、人の子を上げたときに初めて、『わたしはある』ということ、また、わたしが、自分勝手には何もせず、
+    - ただ、父に教えられたとおりに話していることが分かるだろう。
+    '8:29':
+    - わたしをお遣わしになった方は、わたしと共にいてくださる。わたしをひとりにしては置かれない。わたしは、いつもこの方の御心に適うことを行うからである。」
+    '8:30':
+    - これらのことを語られたとき、多くの人々がイエスを信じた。
+  vocabulary:
+    御父: n. おんちち. 御父. the Father (God).
+    悟らなかった: v. さとらなかった. 悟る. to realize / to perceive. past negative form 悟らなかった
+    上げた: v. あげた. 上げる. to lift / to raise. past tense 上げた
+    また: adv. また. また. also / in addition.
+    自分勝手: adj. じぶんかって. 自分勝手. selfish / self-centered.
+    何もせず: exp. なにもせず. 何もせず. without doing anything. negative form of する.
+    ただ: adv. ただ. ただ. only / just / merely.
+    教えられてた: v. おしえられてた. 教えられる. to be taught. past continuous form 教えられてた
+    とおり: n. とおり. とおり. as / in accordance with. used to indicate manner or way.
+    ひとりにしては置かれない: exp. ひとりにしてはおかれない. ひとりにしては置かれる. to not be left alone. negative form
+      of 置かれる.
+    お遣わしになった: v. おつかわしになった. お遣わしになる. to send (honorific). past tense お遣わしになった
+    共に: adv. ともに. 共に. together / with. used to indicate being together with someone.
+    御心: n. みこころ. 御心. the will of God.
+    適う: v. かなう. 適う. to be in accordance with / to suit. dictionary form 適う
+    からである: exp. からである. からである. because / since. used to indicate reason or cause.
+    行う: v. おこなう. 行う. to do / to perform. dictionary form 行う
+    これら: n. これら. これら. these. used to refer to things mentioned above.
+  grammar: null
+  Friday_review: null
