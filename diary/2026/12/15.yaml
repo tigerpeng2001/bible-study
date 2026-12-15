@@ -1,0 +1,49 @@
+date: "2026-12-15"
+weekday: "Tuesday"
+book: "Juan"
+version: "Nueva Biblia de las Américas (NBLA)"
+target_language: "Spanish"
+verses:
+  "8:39":
+    - "Ellos le contestaron: «Abraham es nuestro padre». Jesús les dijo: «Si son hijos de Abraham, hagan las obras de Abraham."
+  "8:40":
+    - Pero ahora me quieren matar, a Mí que les he dicho la verdad que oí de Dios. Esto no lo hizo Abraham.
+  "8:41":
+    - Ustedes hacen los obras de su padre». Ellos le dijeron: «Nosotros no nacimos de fornicación; tenemos un Padre, es decir, Dios».
+  "8:42":
+    - Jesús les dijo: «Si Dios fuera su Padre, me amarían, porque Yo salí de Dios y vine de Él, pues no he venido por Mi propia iniciativa, sino que Él me envió.
+  "8:43":
+    - ¿Por qué no entienden lo que digo? Porque no pueden oír Mi palabra.
+  "8:44":
+    - »Ustedes son de su padre el diablo y quieren hacer los deseos de su padre. 
+    - Él fue un asesino desde el principio, y no se ha mantenido en la verdad porque no hay verdad en él. 
+    - Cuando habla mentira, habla de su propia naturaleza, porque es mentiroso y el padre de la mentira.
+  "8:45":
+    - Pero porque Yo digo la verdad, no me creen.
+  "8:46":
+    - ¿Quién de ustedes me prueba que tengo pecado? Y si digo verdad, ¿por qué ustedes no me creen?
+  "8:47":
+    - El que es de Dios escucha las palabras de Dios; por eso ustedes no escuchan, porque no son de Dios».
+vocabulary:
+  fornicación: "n. fornicación. fornicación. fornication / sexual immorality."
+  fuera: "v. ser. fuera. he/she/it would be. imperfect subjunctive of ser for él/ella/usted."
+  amarían: "v. amar. amarían. they would love. conditional tense of amar for ellos/ellas/ustedes."
+  salí de: "v. salir de. salí de. I came out of. past tense of salir de for yo."
+  vine de: "v. venir de. vine de. I came from. past tense of venir de for yo."
+  pues: "prep. pues. pues. since / because"
+  iniciativa: "n. iniciativa. iniciativa. initiative."
+  sino: "conj. sino. sino. but rather / instead"
+  entienden: "v. entender. entienden. they understand. present tense of entender for ellos/ellas/ustedes."
+  diablo: "n. diablo. diablo. devil / Satan."
+  deseos: "n. deseo. deseos. desire / wish. plural form of deseo."
+  fue: "v. ser. fue. he/she/it was. past tense of ser for él/ella/usted."
+  asesino: "n. asesino. asesino. murderer / killer."
+  desde: "prep. desde. desde. from / since"
+  principio: "n. principio. principio. beginning / principle."
+  ha mantenido: "v. mantener. ha mantenido. he/she/it has maintained. past perfect tense of mantener for él/ella/usted."
+  mentira: "n. mentira. mentira. lie / falsehood."
+  mentiroso: "n. mentiroso. mentiroso. liar."
+  naturaleza: "n. naturaleza. naturaleza. nature / character."
+  prueba: "v. probar. prueba. he/she/it tests / proves. present tense of probar for él/ella/usted."
+grammar:
+Friday_review:
