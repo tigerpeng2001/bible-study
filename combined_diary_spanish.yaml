@@ -5637,3 +5637,49 @@
       for ellos/ellas/ustedes.
   grammar: null
   Friday_review: null
+- date: '2026-12-14'
+  weekday: Monday
+  book: Juan
+  version: Nueva Biblia de las Américas (NBLA)
+  target_language: Spanish
+  verses:
+    '8:31':
+    - Entonces Jesús decía a los judíos que habían creído en Él: «Si ustedes permanecen
+        en Mi palabra, verdaderamente son Mis discípulos;
+    '8:32':
+    - y conocerán la verdad, y la verdad los hará libres».
+    '8:33':
+    - 'Ellos le contestaron: «Somos descendientes de Abraham y nunca hemos sido esclavos
+      de nadie. ¿Cómo dices Tú: ”Serán libres”?»'
+    '8:34':
+    - Jesús les respondió: «En verdad les digo que todo el que comete pecado es esclavo
+        del pecado;
+    '8:35':
+    - y el esclavo no queda en la casa para siempre; el hijo sí permanece para siempre.
+    '8:36':
+    - Así que, si el Hijo los hace libres, ustedes serán realmente libres.
+    '8:37':
+    - Sé que ustedes son descendientes de Abraham; y sin embargo, me quieren matar
+      porque Mi palabra no tiene aceptación en ustedes.
+    '8:38':
+    - Yo hablo lo que he visto con Mi Padre; ustedes, entonces, hacen también lo que
+      oyeron de su padre».
+  vocabulary:
+    permanecen: v. permanecer. permanecen. they remain / stay. present tense for ellos/ustedes
+    conocerán: v. conocer. conocerán. they will know. future tense for ellos/ustedes
+    hará: v. hacer. hará. he/she will do / make. future tense for él/ella
+    hemos sido esclavos: v. ser. hemos sido esclavos. we have been slaves. present
+      perfect tense for nosotros
+    comete: v. cometer. comete. he/she commits. present tense for él/ella
+    esclavo: n. esclavo. esclavo. slave
+    queda: v. quedar. queda. he/she remains / stays. present tense for él/ella
+    hace: v. hacer. hace. he/she does / makes. present tense for él/ella
+    así que: conj. así que. así que. so / therefore
+    sé: v. saber. sé. I know. present tense for yo
+    me quieren matar: v. querer. me quieren matar. they want to kill me. present tense
+      for ellos/ustedes
+    he visto: v. ver. he visto. I have seen. present perfect tense for yo
+    hacen: v. hacer. hacen. they do / make. present tense for ellos/ustedes
+    oyeron: v. oír. oyeron. they heard. past tense for ellos/ustedes
+  grammar: null
+  Friday_review: null
