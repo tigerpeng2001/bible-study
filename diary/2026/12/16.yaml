@@ -1,0 +1,81 @@
+date: "2026-12-16"
+weekday: "Wednesday"
+book: "ヨハネによる福音書"
+version: "新共同訳 (日本聖書協会 1987, 1988)"
+target_language: "Japanese"
+verses:
+  "8:48":
+    - ユダヤ人たちが、「あなたはサマリア人の悪霊に取りつかれていると、我々が言うのも当然ではないか」と言い返すと、
+  "8:49":
+    - イエスはお答えになった。「わたしは悪霊に取りつかれてはいない。わたしは父を重んじているのに、あなたたちはわたしを重んじない。
+  "8:50":
+    - わたしは、自分の栄光を求めていない。わたしの栄光を求め、裁きをなさる方が、ほかにおられる。
+  "8:51":
+    - はっきり言っておく。わたしの言葉を守るなら、その人は決してしぬことがない。」
+  "8:52":
+    - ユダヤ人たちは言った。「あなたが悪霊に取りつかれていることが、今はっきりした。アブラハムは死んだし、預言者たちも死んだ。
+    - ところが、あなたは、『わたしの言葉を守るなら、その人は決して死を味わうことがない』と言う。
+  "8:53":
+    - わたしたちの父アブラハムよりも、あなたは偉大なのか。彼は死んだではないか。預言者たちも死んだ。いったい、あなたは自分を何者だと思っているのか。」
+  "8:54":
+    - イエスはお答えになった。「わたしが自分自身のために栄光を求めようとしているのであれば、わたしの栄光はむなしい。
+    - わたしに栄光を与えてくださるのはわたしの父であって、あなたたちはこの方について、『我々の神だ』と言っている。
+  "8:55":
+    - あなたたちはその方を知らないが、わたしは知っている。わたしがその方を知らないと言えば、あなたたちと同じくわたしも偽り者になる。
+    - しかし、わたしはその方を知っており、その言葉を守っている。
+  "8:56":
+    - あなたたちの父アブラハムは、わたしの日を見るのを楽しみにしていた。そして、それを見て、喜んだのである。」
+  "8:57":
+    - ユダヤ人たちが、「あなたは、まだ五十歳にもならないのに、アブラハムを見たのか」と言うと、
+  "8:58":
+    - イエスは言われた。「はっきり言っておく。アブラハムが生まれる前から、『わたしはある。』」
+  "8:59":
+    - すると、ユダヤ人たちは、石を取り上げ、イエスに投げつけようとした。しかし、イエスは身を隠して、神殿の境内から出て行かれた。
+vocabulary:
+  悪霊: "n. 悪霊. あくりょう. evil spirit / demon."
+  取りつかれている: "v. 取りつかれる. とりつかれている. to be possessed by a spirit / to be possessed by a demon. stative form of 取りつかれる."
+  当然: "adv. 当然. とうぜん. naturally / as a matter of course."
+  言い返す: "v. 言い返す. いいかえす. to retort / to reply back."
+  お答えになった: "v. お答えになる. おこたえになった. to answer (honorific). honorific form of 答える. past tense."
+  重んじている: "v. 重んじる. おもんじている. to respect / to honor. stative form of 重んじる."
+  のに: "conj. のに. のに. although / even though / despite."
+  裁き: "n. 裁き. さばき. judgment / trial."
+  ほかに: "adv. 他に. ほかに. besides / other than that."
+  おられる: "v. 居られる. おられる. to exist / to be (honorific). honorific form of いる."
+  言っておく: "v. 言っておく. いっておく. to say in advance / to mention beforehand. おく is used to indicate doing something in preparation or in advance."
+  守る: "v. 守る. まもる. to protect / to keep / to obey."
+  決して: "adv. 決して. けっして. never / by no means."
+  し: "conj. particle し. and / also / moreover."
+  ところが: "conj. 所が. ところが. however / but / on the other hand."
+  味わう: "v. 味わう. あじわう. to taste / to experience."
+  偉大: "adj. 偉大. いだい. great / mighty."
+  預言者: "n. 預言者. よげんしゃ. prophet."
+  いったい: "adv. 一体. いったい. what on earth / really / in the world."
+  何者: "n. 何者. なにもの. who / what kind of person."
+  求めよう: "v. 求める. もとめよう. to seek / to request. volitional form of 求める."
+  している: "v. する. している. to be doing / to be in the state of doing. stative form of する."
+  あれば: "conj. あれば. あれば. if there is / if it exists."
+  むなしい: "adj. 虚しい. むなしい. empty / futile / vain."
+  与えて下さる: "v. 与えて下さる. あたえてくださる. to give (honorific). honorific form of 与える."
+  同じく: "adv. 同じく. おなじく. likewise / in the same way."
+  偽り者: "n. 偽り者. いつわりもの. liar / false person."
+  楽しみにしている: "v. 楽しみにする. たのしみにしている. to look forward to / to be anticipating. stative form of 楽しみにする."
+  そして: "conj. そして. そして. and / then / thus."
+  喜んだ: "v. 喜ぶ. よろこんだ. to be glad / to rejoice. past tense of 喜ぶ."
+  すると: "conj. すると. すると. then / thereupon / as a result."
+  石: "n. 石. いし. stone."
+  投げつけよう: "v. 投げつける. なげつけよう. to throw at / to hurl at. volitional form of 投げつける."
+  身を隠して: "v. 身を隠す. みをかくして. to hide oneself. te-form of 身を隠す."
+  境内: "n. 境内. けいだい. precincts of a temple / shrine."
+  携帯: "n. 携帯. けいたい. mobile phone / cell phone."
+grammar:
+  お〜になった:
+    reading: "お[連用形]になった (o-[verb_stem]-ni natta)"
+    meaning: "(someone respectful) did [verb] (in the past)"
+    honorific_type: "尊敬語（そんけいご）"
+    form_rule: "お + verb masu-stem (連用形) + になった (plain past of なる)"
+    notes: "Used for native Japanese verbs (和語) to elevate the subject. Common in literary prose, narration, and Bible translations (such as 新共同訳) with plain past なった rather than polite なりました."
+    example:
+      jp: "イエスはお答えになった。"
+      en: "Jesus answered."
+Friday_review:
