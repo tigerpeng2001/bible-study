@@ -11561,3 +11561,81 @@
         jp: イエスはお答えになった。
         en: Jesus answered.
   Friday_review: null
+- date: '2026-12-17'
+  weekday: Thursday
+  book: ヨハネによる福音書
+  version: 新共同訳 (日本聖書協会 1987, 1988)
+  target_language: Japanese
+  verses:
+    '9:1':
+    - さて、イエスは通りすがりに、生まれつき目の見えない人を見かけられた。
+    '9:2':
+    - 弟子たちがイエスに尋ねた。「ラビ、この人が生まれつき目が見えないのは、だれの罪を犯したからですか。本人ですか。それとも、両親ですか。」
+    '9:3':
+    - イエスはお答えになった。「本人が罪を犯したからでも、両親が罪を犯したからでもない。神の業がこの人に現れれためである。」
+    '9:4':
+    - わたしたちは、わたしをお遣わしになった方の業を、まだ日のあるうちに行わねばならない。どれも働くことのできない夜が来る。
+    '9:5':
+    - わたしは、世にいる間、世の光である。」
+    '9:6':
+    - こう言ってから、イエスは地面に唾をし、唾で土をこねてその人の目にお塗りになった。
+    '9:7':
+    - そして、「シロアムーー『遣わせれた者』という意味ーーの池にいって洗いなさい」と言われた。
+    - そこで、彼は行って洗い、目が見えるようになった。帰って来た。
+    '9:8':
+    - 近所の人々や、彼の物乞いをしていたのを前に見ていた人々が、「これは座って物乞いをしていた人ではないが」と言った.
+    '9:9':
+    - 「その人だ」と言う者もいれば、「いや違う。似ているだけだ」と言う者もいた。本人は、「わたしがそうなのです」と言った。
+    '9:10':
+    - そこで人々が、「では、お前の目はどのようにして開いたのか」と言うと、
+    '9:11':
+    - 彼は答えた。「イエスという方が、土おこねてわたいの目に塗り、『シロアムにいって洗いなさい』と言われました。
+    - そこで、行って洗ったら、見えるようになったのです。」
+    '9:12':
+    - 人々が「その人はどこにいるのか」と言うと、彼は「知りません」と言った。
+  vocabulary:
+    さて: adv. さて. さて. well then / now / so. used to transition to a new topic.
+    通りすがり: n. とおりすがり. 通りすがり. passing by / passing through. used to indicate someone
+      encountered while passing by.
+    生まれつき: adv. うまれつき. 生まれつき. from birth / by nature. used to indicate something inherent
+      from birth.
+    目の見えない: adj. めのみえない. 目の見えない. blind. used to describe someone who cannot see.
+    見かけたれた: v. みかけたれた. 見かける. to happen to see / to notice. past passive form 見かけたれた
+    犯した: v. おかした. 犯す. to commit (a sin / a crime). past tense 犯した
+    神の業: n. かみのわざ. 神の業. work of God / divine work. used to indicate actions performed
+      by God.
+    現れる: v. あらわれる. 現れる. to appear / to manifest. dictionary form 現れる
+    お遣わしになった: v. おつかわしになった. お遣わしになる. to send (honorific). past tense お遣わしになった
+    現れれためである: exp. あらわれれためである. 現れる. to appear / to manifest. used to indicate reason
+      or cause.
+    働く: v. はたらく. 働く. to work / to labor. dictionary form 働く
+    地面: n. じめん. 地面. ground / earth. used to indicate the surface of the earth.
+    唾: n. つば. 唾. saliva / spit. used to indicate the substance produced in the mouth.
+    土: n. つち. 土. soil / earth. used to indicate the substance of the ground.
+    こねる: v. 捏ねる. こねる. to knead / to mix thoroughly. dictionary form こねる
+    お塗りになった: v. おぬりになった. お塗りになる. to apply (honorific). past tense お塗りになった
+    意味: n. いみ. 意味. meaning. used to indicate the meaning of a word or phrase.
+    池: n. いけ. 池. pond / pool. used to indicate a body of water, often artificial.
+    洗いなさい: exp. あらいなさい. 洗う. to wash. imperative form used to instruct someone to wash.
+    近所: n. きんじょ. 近所. neighborhood / vicinity. used to indicate the area around one's
+      home.
+    物乞い: n. ものごい. 物乞い. begging / mendicancy. used to indicate the act of asking for
+      alms.
+    座って: v. すわって. 座る. to sit. te-form used to indicate the action of sitting.
+    いや: adv. いや. いや. no / not / disagree. used to indicate disagreement or denial.
+    違う: adj. ちがう. 違う. different / wrong. used to indicate something is not correct
+      or is different.
+    似ている: adj. にている. 似ている. similar / resembling. used to indicate resemblance.
+    開いたのか: exp. ひらいたのか. 開く. to open. used to indicate surprise or inquiry about something
+      having opened.
+  grammar:
+    いや:
+      meaning: no; nah; well, actually; not at all
+      part_of_speech: interjection (感動詞)
+      notes: Colloquial, slightly casual or blunt variant of いいえ. Used in John 9:9
+        (「いや違う。似ているだけだ。」) to push back against an identification; can also signal
+        hesitation, mild protest, or reluctance.
+      example:
+        jp: 「いや違う。似ているだけだ。」
+        en: No, that's not him. He just looks like him.
+  Friday_review: null
