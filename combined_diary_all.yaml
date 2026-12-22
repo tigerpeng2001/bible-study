@@ -11676,3 +11676,40 @@
     tales: adj. tales. tales. such / like these
   grammar: null
   Friday_review: null
+- date: '2026-12-22'
+  weekday: Tuesday
+  book: Juan
+  version: Nueva Biblia de las Américas (NBLA)
+  target_language: Spanish
+  verses:
+    '9:18':
+    - Pero los judíos no le creyeron que había sido ciego, y que había recibido la
+      vista, hasta que llamaron a los padres del que había recibido la vista.
+    '9:19':
+    - y les preguntaron: «¿Es este su hijo, el que ustedes dicen que nació ciego?
+        ¿Cómo es que ahora ve?».
+    '9:20':
+    - Entonces sus padres les contestaron: «Sabemos que este es nuestro hijo, y que
+        nació ciego;
+    '9:21':
+    - pero cómo es que ahora ve, no lo sabemos; o quién le abrió los ojos, nosotros
+      no lo sabemos. Pregúntenle a él; ya es mayor de edad, él hablará por sí mismo».
+    '9:22':
+    - Sus padres dijeron esto porque tenían miedo a los judíos;
+    - porque los judíos ya se habían puesto de acuerdo en que si alguien confesaba
+      que Jesús era el Cristo, fuera expulsado de la sinagoga.
+    '9:23':
+    - Por eso sus padres dijeron: «Ya es mayor de edad; pregúntenle a él».
+  vocabulary:
+    nació: v. nacer. nació. he/she/it was born. past tense of nacer for él/ella/usted.
+    mayor de edad: adj. mayor de edad. mayor de edad. of legal age / grown-up.
+    miedo: n. miedo. miedo. fear.
+    se habían puesto de acuerdo: v. ponerse de acuerdo. se habían puesto de acuerdo.
+      they had agreed. past perfect tense of ponerse de acuerdo for ellos/ellas/ustedes.
+    acuerdo: n. acuerdo. acuerdo. agreement.
+    confesaba: v. confesar. confesaba. he/she/it confessed. imperfect tense of confesar
+      for él/ella/usted.
+    fuera expulsado: v. ser. fuera expulsado. he/she/it would be expelled. imperfect
+      subjunctive of ser for él/ella/usted.
+  grammar: null
+  Friday_review: null
