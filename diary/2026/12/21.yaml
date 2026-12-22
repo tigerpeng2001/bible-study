@@ -1,0 +1,33 @@
+date: "2026-12-21"
+weekday: "Monday"
+book: "Juan"
+version: "Nueva Biblia de las Américas (NBLA)"
+target_language: "Spanish"
+verses:
+  "9:13":
+    - Llevaron ante los fariseos al que antes había sido ciego.
+  "9:14":
+    - Y era día de reposo el día en que Jesús hizo el barro y le abrió los ojos.
+  "9:15":
+    - Por eso los fariseos volvieron también a preguntarle cómo había recibido la vista.
+    - Y él les dijo: «Me puso barro sobre los ojos, y me lavé y veo».
+  "9:16":
+    - Por eso algunos de los fariseos decían: «Este hombre no viene de Dios, porque no guarda el día de reposo».
+    - Pero otros decían: «¿Cómo puede un hombre pecador hacer tales señales?». Y había división entre ellos.
+  "9:17":
+    - Entonces preguntaron otra vez al ciego: «¿Qué dices tú de Él, ya que te abrió los ojos?». «Es un profeta», les respondió.
+vocabulary:
+  llevaron: "v. llevar. llevaron. they brought. past tense for ellos/ustedes"
+  había sido: "v. ser. había sido. he/she had been. past perfect tense for él/ella"
+  ciego: "adj. ciego. ciego. blind"
+  era: "v. ser. era. he/she was. imperfect tense for él/ella"
+  hizo: "v. hacer. hizo. he/she did / made. past tense for él/ella"
+  barro: "n. barro. barro. mud"
+  volvieron: "v. volver. volvieron. they returned. past tense for ellos/ustedes"
+  preguntaron: "v. preguntar. preguntaron. they asked. past tense for ellos/ustedes"
+  puso: "v. poner. puso. he/she put. past tense for él/ella"
+  decían: "v. decir. decían. they said. imperfect tense for ellos/ustedes"
+  guardaba: "v. guardar. guardaba. he/she kept / guarded. imperfect tense for él/ella"
+  tales: "adj. tales. tales. such / like these"
+grammar:
+Friday_review:
