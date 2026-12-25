@@ -5894,3 +5894,63 @@
         jp: 「いや違う。似ているだけだ。」
         en: No, that's not him. He just looks like him.
   Friday_review: null
+- date: '2026-12-23'
+  weekday: Wednesday
+  book: ヨハネによる福音書
+  version: 新共同訳 (日本聖書協会 1987, 1988)
+  target_language: Japanese
+  verses:
+    '9:24':
+    - さて、ユダヤ人たちは、盲人であった人をもう一度呼ぶ出していった。「神の前で正直に答えなさい。わたしたちは、あの者が罪ある人間だと知っているのだ。」
+    '9:25':
+    - 彼は答えた。「あの方が罪人かどうか、わたしには分かりません。ただ一つ知っているのは、目の見えなかったわたしが、今は見えると言うことです。」
+    '9:26':
+    - すると、彼らは言った。「あの者はお前にどんなことをしたのか。お前の目をどうやって開けたのか。」
+    '9:27':
+    - 彼は答えた。「もうお話ししたのに、聞いてくださいませんでした。なぜまた、聞こうとなさるのですか。あなたがたもあの方の弟子になりたいのですか。」
+    '9:28':
+    - そこで、彼らはののしって言った。「お前はあの者の弟子だが、我々はモーセの弟子だ。
+    '9:29':
+    - 我々は、神がモーセに語られたことは知っているが、あの者がどこから来たのかは知らない。」
+    '9:30':
+    - 彼は答えていった。「あの方がどこから来られたか、あなたがたがご存じないとは、実に不思議です。あの方は、わたしの目を開けてくださったのに。
+    '9:31':
+    - 神は罪人の言うことはお聞きにならないと、わたしたちは承知しています。しかし、神をあがめ、その御心を行う人の言うことは、お聞きになります。
+    '9:32':
+    - 生まれつき目が見えなかった者の目を開けた人がいるということなど、これまで一度も聞いたことがありません。
+    '9:33':
+    - あの方が神のもとから来られたのでなければ、何もおできにならなかったはずです。」
+    '9:34':
+    - 彼らは、「お前は全く罪の中に生まれたのに、我々に教えようというのか」と言い返し、彼を外に追い出した。
+  vocabulary:
+    さて: adv. さて. さて. well then / now / so.
+    盲人: n. もうじん. 盲人. blind person.
+    正直: adj. しょうじき. 正直. honest / straightforward.
+    人間:
+    - n. にんげん. 人間. human being.
+    - n. じんかん. 人間. the world / human society. (opposed to individual human being)
+    かどうか: exp. かどうか. かどうか. whether or not.
+    どうやって: exp. どうやって. どうやって. how / by what means.
+    お話し: n. おはなし. お話し. talk / story.
+    なぜまた: exp. なぜまた. なぜまた. why again.
+    語られた: v. かたられた. 語られた. was spoken / was told.
+    追い出した: v. おいだした. 追い出した. drove out / expelled.
+    ご存じ: v. ごぞんじ. ご存じ. ご存知. to know (honorific).
+    実に: adv. じつに. 実に. indeed / truly.
+    不思議: adj. ふしぎ. 不思議. mysterious / strange / wonderful.
+    罪人: n. つみびと. 罪人. sinner.
+    承知しています: exp. しょうちしています. 承知しています. to be aware of / to understand.
+    あがめ: v. あがめる. 崇める. to revere / to honor / to worship.
+    御心: n. みこころ. 御心. God's will.
+    行う: v. おこなう. 行う. to do / to carry out / to perform.
+    ということなど: exp. ということなど. ということなど. things like ~ / such things as ~.
+    これまで: adv. これまで. これまで. until now / so far.
+    ので: conj. ので. ので. because / since.
+    なければ: exp. なければ. なければ. if there is not / if it does not exist.
+    おでき: n. おでき. おでき. thing that can be done / accomplishment.
+    ならなかった: v. ならなかった. ならなかった. did not become / did not happen.
+    鳴らなかった: v. ならなかった. 鳴らなかった. did not ring / did not sound.
+    はず: exp. はず. はず. should / expected to.
+    全く: adv. まったく. 全く. completely / entirely / utterly.
+  grammar: null
+  Friday_review: null
