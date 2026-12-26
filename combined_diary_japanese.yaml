@@ -5954,3 +5954,38 @@
     全く: adv. まったく. 全く. completely / entirely / utterly.
   grammar: null
   Friday_review: null
+- date: '2026-12-24'
+  weekday: Thursday
+  book: ヨハネによる福音書
+  version: 新共同訳 (日本聖書協会 1987, 1988)
+  target_language: Japanese
+  verses:
+    '9:35':
+    - イエスは彼が外に追い出されたことをお聞きになった。そして彼に出会うと、「あなたは人の子を信じるか」と言われた。
+    '9:36':
+    - 彼は答えていった。「主よ、その方はどんな人ですか。その方を信じたいのですが。」
+    '9:37':
+    - イエスは言われた。「あなたは、もうその人を見ている。あなたと話しているのが、その人だ。」
+    '9:38':
+    - 彼が、「主よ、信じます」と言って、ひざまずくと、
+    '9:39':
+    - イエスは言われた。「わたしはこの世に来たのは、裁くためである。こうして、見えない者は見えるようになり、見える者は見えないようになる。」
+    '9:40':
+    - イエスと一緒に居合わせたファリサイ派の人々は、これらのことを聞いて、「我々も見えたいということか」と言った。
+    '9:41':
+    - イエスは言われた。「見えなかったのであれば、罪はなかったであろう。しかし、今、『見える』とあなたたちは言っている。だから、あなたたちの罪は残る。」
+  vocabulary:
+    出合う: v. であう. 出合う. to encounter / to meet by chance. dictionary form 出合う
+    と: conj. と. と. and / with / when. used to indicate conjunction or accompaniment.
+    ひざまずく: v. ひざまずく. 跪く. to kneel. dictionary form ひざまずく
+    裁く: v. さばく. 裁く. to judge / to decide. dictionary form 裁く.
+    ためである: exp. ためである. ためである. because / for the purpose of. used to indicate reason
+      or cause.
+    こうして: exp. こうして. こうして. in this way / thus. used to indicate the manner or method
+      of an action.
+    居合わせる: v. いあわせる. 居合わせる. to happen to be present / to be there by chance. dictionary
+      form 居合わせる
+    であろう: exp. であろう. であろう. probably / it seems. used to indicate conjecture or probability.
+    残る: v. のこる. 残る. to remain / to be left. dictionary form 残る
+  grammar: null
+  Friday_review: null
