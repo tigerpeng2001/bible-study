@@ -5882,3 +5882,110 @@
     pasto: n. pasto. pasto. pasture
   grammar: null
   Friday_review: null
+- date: '2026-12-29'
+  weekday: Tuesday
+  book: Juan
+  version: Nueva Biblia de las Américas (NBLA)
+  target_language: Spanish
+  verses:
+    '10:11':
+    - »Yo soy el buen pastor; el buen pastor da Su vida por las ovejas.
+    '10:12':
+    - Pero el que es un asalariado y no un pastor, que no es el dueño de las ovejas,
+      ve venir al lobo, abandona las ovejas y huye, entonces el lobo las arrebata
+      y las dispersa.
+    '10:13':
+    - El asalariado huye porque solo trabaja por el pago y no le importan las ovejas.
+    '10:14':
+    - Yo soy el buen pastor, y conozco Mis ovejas y ellas Me conocen,
+    '10:15':
+    - al igual que el Padre me conoce y Yo conozco al Padre, y doy Mi vida por las
+      ovejas.
+    '10:16':
+    - »Tengo otras ovejas que no son de este redil; a esas también Yo debo traerlas,
+      y oirán Mi vox, y serán un rebaño con un solo pastor.
+    '10:17':
+    - Por eso el Padre me ama, porque Yo doy Mi vida para tomarla de nuevo.
+    '10:18':
+    - Nadie me la quita, sino que Yo la doy de Mi propia voluntad. Tengo autoridad
+      para darla, y tengo autoridad para tomarla de nuevo. Este mandamiento recibí
+      de Mi Padre».
+    '10:19':
+    - Volvió a surgir una división entre los judíos por estas palabras.
+    '10:20':
+    - Y muchos de ellos decían: «Tiene un demonio y está loco. ¿Por qué le hacen caso?».
+    '10:21':
+    - Otros decían: «Estas no son palabras de un endemoniado. ¿Puede acaso un demonio
+        abrir los ojos de los ciegos?».
+  vocabulary:
+    asalariado: n. asalariado. asalariado. hired worker / employee.
+    dueño: n. dueño. dueño. owner.
+    lobo: n. lobo. lobo. wolf.
+    le importan: v. importar. le importan. they matter to him/her. present tense for
+      él/ella
+    al igual que: phrase. al igual que. just like, in the same way as.
+    redil: n. redil. redil. sheepfold, pen.
+    debo: v. deber. debo. I must / I owe. present tense for yo
+    traerlas: v. traer. traerlas. to bring them. infinitive form
+    rebaño: n. rebaño. rebaño. flock, herd.
+    tomarla de nuevo: v. tomar. tomarla de nuevo. to take it again. infinitive form
+    la quita: v. quitar. la quita. takes it away. present tense for él/ella
+    autoridad: n. autoridad. autoridad. authority.
+    mandamiento: n. mandamiento. mandamiento. commandment.
+    volvió: v. volver. volvió. returned, came back. past tense for él/ella
+    surgir: v. surgir. surgir. to arise, to emerge. infinitive form
+    demonio: n. demonio. demonio. demon, evil spirit.
+    loco: adj. loco. loco. crazy, mad.
+    endemoniado: adj. endemoniado. endemoniado. possessed by a demon.
+    puede: v. poder. puede. can, is able to. present tense for él/ella
+    acaso: adv. acaso. acaso. perhaps, by any chance.
+  grammar: null
+  Friday_review:
+    spanish_o_a_pairs:
+    - unrelated_lookalikes:
+      - caso: case, event (Latin cāsus, -ūs)
+        casa: house (Latin casa)
+      - caballo: horse (Latin caballus. yegua [mare, female horse Latin equus])
+        caballa: mackerel (Latin macula / caballa)
+    - false_friends_and_sharp_shifts:
+      - banco: bank, bench
+        banca: banking industry, bench
+      - punto: point, dot, stitch
+        punta: tip, sharp end
+      - puerto: port, harbor
+        puerta: door
+      - suelo: floor, ground, soil
+        suela: shoe sole
+      - cerco: enclosure, siege, frame
+        cerca: fence, near
+    - tree_vs_fruit_and_whole_vs_part:
+      - manzano: apple tree
+        manzana: apple, city block
+      - naranjo: orange tree
+        naranja: orange
+      - cerezo: cherry tree
+        cereza: cherry
+      - leño: log, wood block
+        leña: firewood
+      - fruto: fruit, yield
+        fruta: edible fruit
+    - objects_tools_and_containers:
+      - bolso: handbag, purse
+        bolsa: bag, stock market
+      - cesto: deep basket
+        cesta: basket
+      - cubo: bucket, cube
+        cuba: vat, cask, tub
+      - jarro: jug, pitcher
+        jarra: pitcher, mug
+      - cuadro: painting, frame, square
+        cuadra: stable, city block
+    - roles_and_nuanced_shifts:
+      - partido: match, political party
+        partida: departure, batch
+      - cuento: story, tale
+        cuenta: bill, account, count
+      - cabo: cape, corporal, end
+        caba: hut, cabin
+      - rato: short time, while
+        rata: rat
