@@ -11980,3 +11980,76 @@
         caba: hut, cabin
       - rato: short time, while
         rata: rat
+- date: '2026-12-30'
+  weekday: Wednesday
+  book: ヨハネによる福音書
+  version: 新共同訳 (日本聖書協会 1987, 1988)
+  target_language: Japanese
+  verses:
+    '10:22':
+    - そのころ、エルサレムで神殿奉献記念祭が行われた。冬であった。
+    '10:23':
+    - イエスは、神殿の境内でソロモンの回廊を歩いておられた。
+    '10:24':
+    - すると、ユダヤ人たちがイエスを取り囲んで言った。「いつまで、わたしたちに気をもませるのか。もしメシアなら、はっきりそう言いなさい。」
+    '10:25':
+    - イエスは答えられた。「わたしは言ったが、あなたたちは信じない。わたしが父の名によって行う業が、わたしについて証しをしている。
+    '10:26':
+    - しかし、あなたたちは信じない。わたしの羊ではないからである。
+    '10:27':
+    - わたしの羊はわたしの声を聞き分ける。わたしは彼らを知っており、彼らはわたしに従う。
+    '10:28':
+    - わたしは彼らに永遠の命を与える。彼らは決して滅びず、だれも彼らをわたしの手から奪うことはできない。
+    '10:29':
+    - わたしの父がわたしにくださったものは、すべてのものより偉大であり、だれも父の手から奪うことはできない。
+    '10:30':
+    - わたしと父とは一つである。
+  vocabulary:
+    そのころ: adv. そのころ. その頃. at that time / around then.
+    神殿: n. しんでん. 神殿. temple.
+    奉献: n. ほうけん. 奉献. dedication / offering.
+    記念祭: n. きねんさい. 記念祭. commemorative festival.
+    行なわれた: v. おこなわれる. 行なわれる. was held / was conducted. past tense for passive form.
+    冬: n. ふゆ. 冬. winter. (春[はる], spring; 夏[なつ], summer; 秋[あき], autumn.)
+    境内: n. けいだい. 境内. precincts / grounds of a temple or shrine.
+    回廊: n. かいろう. 回廊. corridor / cloister.
+    歩いておられた: v. ある. 歩いておられる. was walking. past progressive tense for honorific form.
+    すると: conj. すると. すると. then / thereupon.
+    取り囲んで: v. とりかこんで. 取り囲む. to surround / to encircle. て-form of the verb.
+    いつまで: adv. いつまで. いつまで. until when / how long.
+    気をもませる: v. きをもませる. 気をもませる. to worry / to cause someone to worry.
+    証し: n. しょうし. 証し. testimony / evidence.
+    羊: n. ひつじ. 羊. sheep.
+    聴き分ける: v. ききわける. 聴き分ける. to distinguish by listening / to recognize by hearing.
+    知っており: v. しっており. 知っておる. to know / to be aware of. て-form of the verb 知っておる.
+    従う: v. したがう. 従う. to follow / to obey.
+    与える: v. あたえる. 与える. to give / to grant.
+    滅びず: v. ほろびず. 滅びる. to perish / to be destroyed. negative form.
+    奪う: v. うばう. 奪う. to take away / to snatch.
+    すべて: adv. すべて. すべて. all / everything.
+  grammar: null
+  滅びず:
+    base_verb:
+      form: 滅びる
+      meaning: to perish; to be destroyed
+    steps:
+    - step: Negative stem (未然形)
+      action: Drop る
+      result: 滅び (horobi)
+    - step: Negative suffix
+      action: Attach literary/classical negative auxiliary ず (zu)
+      equivalent_modern: ない
+      result: 滅びず
+    grammar_role:
+      function: Continuative negative
+      modern_equivalents:
+      - ～なくて
+      - ～ないで
+      translation_in_context: will never perish, and...
+      esv_parallel: they will never perish, and no one will snatch them out of my
+        hand.
+    historical_note:
+      older_verb: 滅ぶ「ほろぶ
+      explanation: 滅ぶ is an older, less common form, which makes it easy to confuse
+        with 滅びる. In modern Japanese, 滅びる is standard, so ず attaches to its stem 滅び.
+  Friday_review: null
