@@ -12053,3 +12053,84 @@
       explanation: 滅ぶ is an older, less common form, which makes it easy to confuse
         with 滅びる. In modern Japanese, 滅びる is standard, so ず attaches to its stem 滅び.
   Friday_review: null
+- date: '2026-12-31'
+  weekday: Thursday
+  book: ヨハネによる福音書
+  version: 新共同訳 (日本聖書協会 1987, 1988)
+  target_language: Japanese
+  verses:
+    '10:31':
+    - ユダヤ人たちは、イエスを石で撃ち殺そうとして、また石を取り上げた。
+    '10:32':
+    - すると、イエスは言われた。「わたしは、父が与えてくださった多くの善い業をあなたたちに示した。その中のどの業のために、石で撃ち殺そうとするのか。」
+    '10:33':
+    - ユダヤ人たちは答えた。「善い業のことで、石で撃ち殺しのではない。神を冒涜したからだ。あなたは、人間なのに、自分を神としているからだ。」
+    '10:34':
+    - そこで、イエスは言われた。「あなたたちの律法に、『わたしは言う。あなたたちは神々である』と書いてあるではないか。
+    '10:35':
+    - 神に言葉を受けた人たちが、『神々』と言われている。そして、聖書が廃れることはありえない。
+    '10:36':
+    - それなら、父から聖なる者とされて世に遣わされたわたしが、『わたしは神の子である』と言ったからとて、どうして『神を冒涜している』と言うのか。
+    '10:37':
+    - もし、わたしが父の業を行っていないのであれば、わたしを信じなくてもよい。
+    '10:38':
+    - しかし、行っているのであれば、わたしを信じなくても、その業を信じなさい。そうすれば、父がわたしの内におられ、わたしが父の内にいることを、あなたたちは知り、また悟るだろう。」
+    '10:39':
+    - そこで、ユダヤ人たちはまたイエスを捕らえようとしたが、イエスは彼らの手を逃れて、去って行かれた。
+    '10:40':
+    - イエスは、再びヨルダンの向こう側、ヨハネが最初に洗礼を授けていた所に行って、そこに滞在された。
+    '10:41':
+    - 多くの人がイエスのもとに来て言った。「ヨハネは何のしるしも行わなかったが、彼がこの方について話したことは、すべて本当だった。」
+    '10:42':
+    - そこでは、多くの人がイエスを信じた。
+  vocabulary:
+    撃ち殺そうとして: v. うちころそうとして. 撃ち殺そうとする. to try to kill by stoning. て-form of the verb
+      撃ち殺そうとする.
+    取り上げた: v. とりあげた. 取り上げる. to pick up / to take up. past tense of 取り上げる.
+    とする: v. とする. とする. to try to do / to attempt. dictionary form とする.
+    冒涜: n. ぼうとく. 冒涜. blasphemy.
+    なのに: conjunction. なのに. even though / despite the fact that.
+    聖書: せいしょ. noun. Bible, Holy Scripture
+    廃れる: すたれる. verb. to become obsolete, to fall into disuse
+    ありえない: ありえない. あり得ない. expression. impossible, cannot happen
+    それなら: expression. それなら. if that is the case / then
+    聖なる者: せいなるもの. noun. holy person, saint
+    もし: expression. もし. if, in case
+    悟る: さとる. verb. to realize, to understand, to perceive
+    逃がれて: v. にげがれて. 逃がれる. to escape, to get away. te-form of 逃がれる.
+    去っていかれた: v. さっていかれた. 去って行かれる. to leave, to go away (honorific). past tense of
+      去って行かれる.
+    再び: ふたたび. adverb. again, once more
+    向こう側: むこうがわ. noun. the other side, opposite side
+    最初: さいしょ. noun. the first time, beginning
+    授け: さずけ. verb. to confer, to grant, to bestow (here in the context of baptism)
+      masu-stem of 授ける.
+    滞在た: たいざいた. 滞在する. to stay, to reside. past tense of 滞在する.
+  grammar:
+    打ち殺そうとするのか:
+    - 打ち殺そう："うちころそう. volitional form of 打ち殺す[うちころす]"
+    - と: particle. quotative/framing ). marking intention/complement
+    - する: try to / be about to (with volitional + と)
+    - の: particle nominalizer/explanatory. question/explanation framing
+    - か: particle. question marker
+    人間なのに、自分を神としているからだ:
+    - 人間: にんげん. noun. human being, person
+    - なのに: conjunctive particle. even though, despite being (attaches to na-adj/noun
+        + な)
+    - 自分: じぶん. pronoun/noun. oneself, yourself (refers to あなた here)
+    - を: particle. direct object marker
+    - 神: かみ. noun. God, deity
+    - とする: expression. to treat as, regard as, make into (here in te-form としている).
+        for AをBとする frame
+    - いる: 'auxiliary verb. progressive/resulting state (with として -> としている: making/claiming
+        oneself to be)'
+    - から: conjunctive particle. because, since (gives the reason)
+    - だ: copula. explanatory/assertive ending (often paired with から in casual/direct
+        speech)
+    聖なる者とされて:
+    - 聖なる: せいなる. pre-noun adjectival (連体詞). holy, consecrated, sacred
+    - 者: もの. noun. one, person
+    - と: particle. quotative/framing (marks role in Aとされる)
+    - とされて: auxiliary verb (passive te-form). having been made/designated as (from
+        とする)
+  Friday_review: null
